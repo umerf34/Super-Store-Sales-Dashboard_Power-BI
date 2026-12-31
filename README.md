@@ -6,7 +6,7 @@ I wanted a simple view of Super Store sales for 2019 and 2020: where sales and p
 
 I loaded `SuperStore_Sales_Dataset.csv`. After the Power Query steps the table has 5,901 rows. Orders run from 1 Jan 2019 to 31 Dec 2020, all in the United States. There are 3,003 order IDs and 773 customers.
 
-The CSV is not in this repo. The model still points at `C:\Users\ADMIN\Downloads\SuperStore_Sales_Dataset.csv` from when I built the file. I did not find a license or source note saved with the project, so I am leaving that blank.
+The model still points at `C:\Users\ADMIN\Downloads\SuperStore_Sales_Dataset.csv` from when I built the file. The CSV itself is outside this repo.
 
 In Power Query I dropped `ind1` and `ind2` (both empty) and replaced `#N/A` in Returns with 0. I also added `AvergDelivery`, which is the day gap between Order Date and Ship Date.
 
@@ -16,7 +16,7 @@ Page 1 is the sales dashboard. Region slicer at the top. Cards for Sales, Orders
 
 The Orders card is summing Quantity. The label still says Orders.
 
-Page 2 is a 15-day forecast with a 95% band. The line is daily `AvergDelivery`. There is another forecast page in the file, named DulipicateForecasting, that uses Sales instead. The PDF export is the dashboard plus the AvergDelivery forecast page.
+Page 2 is a 15-day forecast with a 95% band. The line is daily `AvergDelivery`. There is another forecast page in the file, named DulipicateForecasting, that charts Sales. The PDF export is the dashboard plus the AvergDelivery forecast page.
 
 When I exported the PDF, Region was set to West. That is why the cards show 7,298, 522K, and 68K.
 
@@ -30,7 +30,7 @@ West is the largest region ($522,441 sales, $67,860 profit). South is the smalle
 
 Office Supplies leads category sales at $643,708. Technology is next at $470,588, and it makes more profit ($90,458 vs $74,797). Furniture sells $451,509 and keeps about $10,007. Tables are the sore spot: $119,294 sales and -$11,092 profit.
 
-COD is about 43% of sales, Online about 35%, Cards about 22%. Consumer is the biggest segment.
+COD is about 43% of sales, Online about 35%, Cards about 22%. Consumer is the biggest segment, a bit under half of sales.
 
 Standard Class carries most of the shipping sales. Same Day is a small share. Average order-to-ship time is 3.93 days.
 
